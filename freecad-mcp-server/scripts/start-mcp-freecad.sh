@@ -20,7 +20,7 @@ NC='\033[0m' # No Color
 # Configuration
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 PROJECT_DIR="$(dirname "$SCRIPT_DIR")"
-FREECAD_APPIMAGE="${FREECAD_APPIMAGE:-$HOME/.local/bin/FreeCAD_1.1.3-Linux-x86_64-py311.AppImage}"
+FREECAD_APPIMAGE="${FREECAD_APPIMAGE:-$HOME/.local/bin/FreeCAD_26.3-Linux-x86_64.AppImage}"
 MAMBA_ENV="freecad-mcp"
 MAMBA_ACTIVATE="$HOME/miniforge3/bin/activate"
 MAMBA_ENV_PREFIX="$HOME/miniforge3/envs/$MAMBA_ENV"
@@ -478,7 +478,7 @@ OPTIONS:
     --mcp-only              Start only MCP server (no FreeCAD)
     --no-validate           Skip connection validation
     --skip-freecad          Skip FreeCAD launch (start MCP only)
-    --appimage PATH         Path to FreeCAD AppImage (default: ~/.local/bin/FreeCAD_1.1.3-Linux-x86_64-py311.AppImage)
+    --appimage PATH         Path to FreeCAD AppImage (default: ~/.local/bin/FreeCAD_26.3-Linux-x86_64.AppImage)
     --interactive, -i       Show interactive menu (default if no args)
     --version               Show version info
 
