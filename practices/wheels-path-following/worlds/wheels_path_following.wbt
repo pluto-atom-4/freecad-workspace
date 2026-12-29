@@ -1,56 +1,46 @@
-#VRML_SIM R2025a utf8
+#VRML_SIM R2027a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2027a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2027a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2027a/projects/appearances/protos/SandyGround.proto"
 
 WorldInfo {
   info [
-    "wheels_path_following (freecad-workspace issue 577): two velocity-driven wheels with GPS and compass, sim only."
+    "Wheeled path-following demo on the moose arena: a two-wheel robot with GPS and compass."
   ]
-  title "wheels_path_following"
-  coordinateSystem "ENU"
+  title "Wheels Path Following"
+  CFM 0.0003
+  ERP 0.4
   basicTimeStep 16
-  contactProperties [
-    ContactProperties {
-      material1 "body"
-      material2 "default"
-      coulombFriction [ 0 ]
-    }
-  ]
 }
-
 Viewpoint {
-  orientation -0.3 0.3 0.9 1.2
-  position -0.25 -0.35 0.35
+  orientation -0.22311591330269342 0.05825670531162727 0.9730495596408947 2.6439975480361126
+  position 3.7362525892898306 0.7770992983069598 13.935617455167222
+  near 1
+  follow "wheels_path_following"
 }
-
-Background {
-  skyColor [0.6 0.75 0.95]
+TexturedBackground {
 }
-
-DirectionalLight {
-  direction -0.5 -0.5 -1.0
-  intensity 1.0
-  ambientIntensity 0.4
+TexturedBackgroundLight {
+  luminosity 0.8
 }
-
-Solid {
-  translation 0 0 -0.01
+DEF PLANE Solid {
   children [
     Shape {
-      appearance Appearance {
-        material Material {
-          diffuseColor 0.75 0.75 0.75
+      appearance SandyGround {
+        textureTransform TextureTransform {
+          rotation 0.2
+          scale 200 200
         }
       }
-      geometry Box {
-        size 2.0 2.0 0.02
+      geometry DEF PLANE_SHAPE Plane {
+        size 2000 2000
       }
     }
   ]
-  name "floor"
-  boundingObject Box {
-    size 2.0 2.0 0.02
-  }
+  name "plane"
+  boundingObject USE PLANE_SHAPE
 }
-
 Robot {
   translation 0 0 0.03
   rotation 1 0 0 -1.57079633
