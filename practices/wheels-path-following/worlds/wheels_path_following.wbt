@@ -55,6 +55,12 @@ Robot {
   translation 0 0 0.03
   rotation 1 0 0 -1.57079633
   children [
+    GPS {
+      name "gps"
+    }
+    Compass {
+      name "compass"
+    }
     Transform {
       translation 0 0 0.024
       children [
@@ -196,14 +202,6 @@ Robot {
           mass 0.05
         }
       }
-    }
-  ]
-  device [
-    GPS {
-      name "gps"
-    }
-    Compass {
-      name "compass"
     }
   ]
   contactMaterial "body"

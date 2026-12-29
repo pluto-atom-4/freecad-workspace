@@ -78,14 +78,14 @@ def main() -> None:
     print("wheels path following started")
     robot.step(1000)
 
-    left_motor = robot.getMotor("wheel_motor_left")
-    right_motor = robot.getMotor("wheel_motor_right")
+    left_motor = robot.getDevice("wheel_motor_left")
+    right_motor = robot.getDevice("wheel_motor_right")
     left_motor.setPosition(float("inf"))
     right_motor.setPosition(float("inf"))
 
-    gps = robot.getGPS("gps")
+    gps = robot.getDevice("gps")
     gps.enable(TIME_STEP)
-    compass = robot.getCompass("compass")
+    compass = robot.getDevice("compass")
     compass.enable(TIME_STEP)
 
     while robot.step(TIME_STEP) != -1:
