@@ -11,9 +11,11 @@ Moose path-following controller ported from C to Python for Webots.
 
 ## Run the moose world with the MCP bridge
 
-1. Install the bridge into the world (creates `moose_demo.wbt.bak` first):
-   `install_bridge_into_world(world_path="<absolute path>/practices/moose-path-following-python/worlds/moose_demo.wbt")`
-2. Reload `moose_demo.wbt` in Webots.
-3. Check the bridge: `get_simulation_state` should return the world name, not a connection error (127.0.0.1:10022).
+Run these from a Claude Code session with the Webots MCP server connected. The bridge command is an MCP tool, not a shell command.
 
-The world file is untracked in git, so this edit stays local and is not part of the PR.
+1. Ask Claude to call `install_bridge_into_world` on `practices/moose-path-following-python/worlds/moose_demo.wbt` (absolute path). It backs up the world to `moose_demo.wbt.bak`, adds the `mcp_bridge` robot, and copies the `mcp_bridge` and `mcp_robot` controllers into `controllers/`.
+2. In Webots, reload `moose_demo.wbt`. Keep the window open.
+3. Ask Claude to check `get_simulation_state`. It should name the moose world, not report a connection error on 127.0.0.1:10022.
+4. In the Webots console, look for `You can drive this robot:`. Its absence means the moose controller did not start.
+
+The world and the copied controllers are untracked in git, so these local changes are not part of the PR.
