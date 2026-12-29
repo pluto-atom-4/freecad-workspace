@@ -56,7 +56,7 @@ def run_autopilot(
     dy = target_y - y
     distance = math.sqrt(dx * dx + dy * dy)
     # Robot is rolled -90 deg about x, so local y is vertical; horizontal north is x and z.
-    robot_angle = math.atan2(north_x, north_z)
+    robot_angle = math.atan2(-north_x, north_z)
     target_angle = math.atan2(dy, dx)
     beta = modulus_double(target_angle - robot_angle, 2.0 * math.pi) - math.pi
     if beta > 0:
