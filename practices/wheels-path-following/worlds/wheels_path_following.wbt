@@ -195,41 +195,8 @@ Robot {
     }
   ]
   contactMaterial "body"
-  boundingObject Group {
-    children [
-      Transform {
-        translation 0 0 0.024
-        children [
-          Box {
-            size 0.04 0.02 0.04
-          }
-        ]
-      }
-      Transform {
-        translation 0 0 -0.024
-        children [
-          Box {
-            size 0.04 0.02 0.04
-          }
-        ]
-      }
-      Transform {
-        translation 0.02 0.0195 0
-        children [
-          Box {
-            size 0.004 0.020 0.004
-          }
-        ]
-      }
-      Transform {
-        translation -0.02 0.0195 0
-        children [
-          Box {
-            size 0.004 0.020 0.004
-          }
-        ]
-      }
-    ]
+  boundingObject Box {
+    size 0.04 0.02 0.088
   }
   physics Physics {
     density -1
