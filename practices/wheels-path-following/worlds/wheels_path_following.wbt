@@ -14,8 +14,8 @@ WorldInfo {
   basicTimeStep 16
 }
 Viewpoint {
-  orientation 1 0 0 0
-  position 0 0 0.5
+  orientation 1 0 0 1.19
+  position 0 -0.3 0.15
   near 0.01
 }
 TexturedBackground {
