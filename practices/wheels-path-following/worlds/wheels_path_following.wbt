@@ -2,7 +2,6 @@
 
 EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2027a/projects/objects/backgrounds/protos/TexturedBackground.proto"
 EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2027a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
-EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2027a/projects/appearances/protos/SandyGround.proto"
 
 WorldInfo {
   info [
@@ -26,14 +25,13 @@ TexturedBackgroundLight {
 DEF PLANE Solid {
   children [
     Shape {
-      appearance SandyGround {
-        textureTransform TextureTransform {
-          rotation 0.2
-          scale 200 200
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.76 0.70 0.55
         }
       }
       geometry DEF PLANE_SHAPE Plane {
-        size 2000 2000
+        size 20 20
       }
     }
   ]

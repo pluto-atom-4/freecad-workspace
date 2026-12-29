@@ -7,23 +7,25 @@ from controller import GPS, Compass, Motor, Robot
 TIME_STEP = 16  # ms; equals basicTimeStep in worlds/wheels_path_following.wbt
 MAX_SPEED = 3.0  # rad/s; motor maxVelocity is 3.5
 BASE_SPEED = 2.0  # rad/s; forward speed when heading is aligned
-DISTANCE_TOLERANCE = 0.015  # m
+SCALE = 0.01  # reference moose world metres -> this world metres
+DISTANCE_TOLERANCE = 1.5 * SCALE  # m; moose tolerance scaled
 TURN_COEFFICIENT = 4.0
-TARGETS: list[tuple[float, float]] = [
-    (-0.04209318, 0.09147717),
-    (0.00946812, 0.09404304),
-    (0.00175989, -0.01784311),
-    (-0.02805353, -0.08829694),
-    (-0.0384673, -0.15602851),
-    (-0.04394915, -0.24550777),
-    (-0.01701877, -0.33617226),
-    (-0.04394915, -0.24550777),
-    (-0.0384673, -0.15602851),
-    (-0.02805353, -0.08829694),
-    (0.00175989, -0.01784311),
-    (0.00946812, 0.09404304),
-    (-0.07930821, 0.06421292),
+MOOSE_TARGETS: list[tuple[float, float]] = [
+    (-4.209318, 9.147717),
+    (0.946812, 9.404304),
+    (0.175989, -1.784311),
+    (-2.805353, -8.829694),
+    (-3.84673, -15.602851),
+    (-4.394915, -24.550777),
+    (-1.701877, -33.617226),
+    (-4.394915, -24.550777),
+    (-3.84673, -15.602851),
+    (-2.805353, -8.829694),
+    (0.175989, -1.784311),
+    (0.946812, 9.404304),
+    (-7.930821, 6.421292),
 ]
+TARGETS: list[tuple[float, float]] = [(x * SCALE, y * SCALE) for x, y in MOOSE_TARGETS]
 ORDINAL_SUFFIXES = {0: "st", 1: "nd", 2: "rd"}
 
 current_target_index = 0
