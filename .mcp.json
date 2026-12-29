@@ -25,6 +25,14 @@
       "type": "stdio",
       "command": "graphify-mcp",
       "args": ["graphify-out/graph.json"]
+    },
+    "webots": {
+      "type": "stdio",
+      "command": "/home/pluto-atom-4/.local/opt/webotMCP/.venv/bin/python",
+      "args": ["/home/pluto-atom-4/.local/opt/webotMCP/server/main.py"],
+      "env": {
+        "WEBOTS_HOME": "/home/pluto-atom-4/.local/opt/webots-R2027a"
+      }
     }
   }
 }
