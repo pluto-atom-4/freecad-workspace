@@ -14,9 +14,9 @@ WorldInfo {
   basicTimeStep 16
 }
 Viewpoint {
-  orientation -0.22311591330269342 0.05825670531162727 0.9730495596408947 2.6439975480361126
-  position 3.7362525892898306 0.7770992983069598 13.935617455167222
-  near 1
+  orientation 1 0 0 0.95
+  position 0 -0.35 0.25
+  near 0.01
   follow "wheels_path_following"
 }
 TexturedBackground {
