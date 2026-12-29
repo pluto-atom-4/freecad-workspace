@@ -6,6 +6,7 @@ from controller import GPS, Compass, Motor, Robot
 
 TIME_STEP = 16  # ms; equals basicTimeStep in worlds/wheels_path_following.wbt
 MAX_SPEED = 3.0  # rad/s; motor maxVelocity is 3.5
+BASE_SPEED = 2.0  # rad/s; forward speed when heading is aligned
 DISTANCE_TOLERANCE = 0.015  # m
 TURN_COEFFICIENT = 4.0
 TARGETS: list[tuple[float, float]] = [
@@ -47,12 +48,13 @@ def run_autopilot(
     left = 0.0
     right = 0.0
     x, y, _ = gps.getValues()
-    north_x, north_y, _ = compass.getValues()
+    north_x, _, north_z = compass.getValues()
     target_x, target_y = TARGETS[current_target_index]
     dx = target_x - x
     dy = target_y - y
     distance = math.sqrt(dx * dx + dy * dy)
-    robot_angle = math.atan2(north_x, north_y)
+    # Robot is rolled -90 deg about x, so local y is vertical; horizontal north is x and z.
+    robot_angle = math.atan2(north_x, north_z)
     target_angle = math.atan2(dy, dx)
     beta = modulus_double(target_angle - robot_angle, 2.0 * math.pi) - math.pi
     if beta > 0:
@@ -64,8 +66,8 @@ def run_autopilot(
         print(f"{current_target_index + 1}{suffix} target reached")
         current_target_index = (current_target_index + 1) % len(TARGETS)
     else:
-        left = MAX_SPEED - math.pi + TURN_COEFFICIENT * beta
-        right = MAX_SPEED - math.pi - TURN_COEFFICIENT * beta
+        left = BASE_SPEED + TURN_COEFFICIENT * beta
+        right = BASE_SPEED - TURN_COEFFICIENT * beta
         left = max(-MAX_SPEED, min(MAX_SPEED, left))
         right = max(-MAX_SPEED, min(MAX_SPEED, right))
     set_speed(left_motor, right_motor, left, right)
