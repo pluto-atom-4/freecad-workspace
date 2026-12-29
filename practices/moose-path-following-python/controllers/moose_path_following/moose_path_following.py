@@ -12,7 +12,6 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 #
-# Changed: Python port of the Cyberbotics moose_path_following.c controller.
 """Webots controller: GPS/compass waypoint autopilot for the moose, with keyboard override."""
 
 import math
