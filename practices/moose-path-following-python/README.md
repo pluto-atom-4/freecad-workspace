@@ -19,3 +19,11 @@ Run these from a Claude Code session with the Webots MCP server connected. The b
 4. In the Webots console, look for `You can drive this robot:`. Its absence means the moose controller did not start.
 
 The world and the copied controllers are untracked in git, so these local changes are not part of the PR.
+
+## Check the bridge copies
+
+`controllers/mcp_bridge/` and `controllers/mcp_robot/` are copies of the MCP server's bridge. To check they still match the installed server (default `~/.local/opt/webotMCP/controllers`):
+
+    python3 practices/moose-path-following-python/tools/check_bridge_sync.py
+
+It exits 1 on any difference. If it fails, re-run `install_bridge_into_world` and commit the updated files.
