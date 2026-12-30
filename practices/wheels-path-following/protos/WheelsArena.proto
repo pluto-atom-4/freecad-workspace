@@ -2,6 +2,7 @@
 
 EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2027a/projects/appearances/protos/SandyGround.proto"
 EXTERNPROTO "WheelsTrees.proto"
+EXTERNPROTO "WheelsBoxes.proto"
 
 PROTO WheelsArena [] {
   Group {
@@ -45,106 +46,8 @@ Solid {
   boundingObject USE TERRAIN_GRID
   locked TRUE
 }
-Solid {
-  translation -0.412023 -2.551635 0.046866
-  children [
-    Shape {
-      appearance Appearance {
-        material Material {
-          diffuseColor 0.55 0.40 0.25
-        }
-      }
-      geometry Box {
-        size 0.112500 0.056250 0.093750
-      }
+    WheelsBoxes {
     }
-  ]
-  name "box 1"
-  boundingObject Box {
-    size 0.112500 0.056250 0.093750
-  }
-  locked TRUE
-}
-Solid {
-  translation -0.282023 -2.551635 0.046866
-  children [
-    Shape {
-      appearance Appearance {
-        material Material {
-          diffuseColor 0.55 0.40 0.25
-        }
-      }
-      geometry Box {
-        size 0.112500 0.056250 0.093750
-      }
-    }
-  ]
-  name "box 2"
-  boundingObject Box {
-    size 0.112500 0.056250 0.093750
-  }
-  locked TRUE
-}
-Solid {
-  translation -0.542023 -2.551635 0.046866
-  children [
-    Shape {
-      appearance Appearance {
-        material Material {
-          diffuseColor 0.55 0.40 0.25
-        }
-      }
-      geometry Box {
-        size 0.112500 0.056250 0.093750
-      }
-    }
-  ]
-  name "box 3"
-  boundingObject Box {
-    size 0.112500 0.056250 0.093750
-  }
-  locked TRUE
-}
-Solid {
-  translation -0.347023 -2.681635 0.046866
-  children [
-    Shape {
-      appearance Appearance {
-        material Material {
-          diffuseColor 0.55 0.40 0.25
-        }
-      }
-      geometry Box {
-        size 0.112500 0.056250 0.093750
-      }
-    }
-  ]
-  name "box 4"
-  boundingObject Box {
-    size 0.112500 0.056250 0.093750
-  }
-  locked TRUE
-}
-Solid {
-  translation -0.477023 -2.681635 0.046866
-  children [
-    Shape {
-      appearance Appearance {
-        material Material {
-          diffuseColor 0.55 0.40 0.25
-        }
-      }
-      geometry Box {
-        size 0.112500 0.056250 0.093750
-      }
-    }
-  ]
-  name "box 5"
-  boundingObject Box {
-    size 0.112500 0.056250 0.093750
-  }
-  locked TRUE
-}
     WheelsTrees {
     }
     ]
