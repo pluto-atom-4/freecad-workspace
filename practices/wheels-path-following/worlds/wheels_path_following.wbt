@@ -64,632 +64,6 @@ Solid {
   locked TRUE
 }
 Solid {
-  translation -0.394624 0.857598 0.219935
-  children [
-    Shape {
-      appearance Appearance {
-        material Material {
-          diffuseColor 0.9 0.9 0.9
-        }
-      }
-      geometry Cylinder {
-        height 0.05
-        radius 0.001
-      }
-    }
-    Transform {
-      translation 0 0 0.02
-      children [
-        Shape {
-          appearance Appearance {
-            material Material {
-              diffuseColor 1 0 0
-            }
-          }
-          geometry Box {
-            size 0.001 0.03 0.02
-          }
-        }
-      ]
-    }
-  ]
-  name "flag 1"
-}
-Solid {
-  translation 0.088764 0.881653 0.200726
-  children [
-    Shape {
-      appearance Appearance {
-        material Material {
-          diffuseColor 0.9 0.9 0.9
-        }
-      }
-      geometry Cylinder {
-        height 0.05
-        radius 0.001
-      }
-    }
-    Transform {
-      translation 0 0 0.02
-      children [
-        Shape {
-          appearance Appearance {
-            material Material {
-              diffuseColor 0 1 0
-            }
-          }
-          geometry Box {
-            size 0.001 0.03 0.02
-          }
-        }
-      ]
-    }
-  ]
-  name "flag 2"
-}
-Solid {
-  translation 0.016499 -0.167279 0.096485
-  children [
-    Shape {
-      appearance Appearance {
-        material Material {
-          diffuseColor 0.9 0.9 0.9
-        }
-      }
-      geometry Cylinder {
-        height 0.05
-        radius 0.001
-      }
-    }
-    Transform {
-      translation 0 0 0.02
-      children [
-        Shape {
-          appearance Appearance {
-            material Material {
-              diffuseColor 0 0 1
-            }
-          }
-          geometry Box {
-            size 0.001 0.03 0.02
-          }
-        }
-      ]
-    }
-  ]
-  name "flag 3"
-}
-Solid {
-  translation -0.263002 -0.827784 0.087131
-  children [
-    Shape {
-      appearance Appearance {
-        material Material {
-          diffuseColor 0.9 0.9 0.9
-        }
-      }
-      geometry Cylinder {
-        height 0.05
-        radius 0.001
-      }
-    }
-    Transform {
-      translation 0 0 0.02
-      children [
-        Shape {
-          appearance Appearance {
-            material Material {
-              diffuseColor 1 1 0
-            }
-          }
-          geometry Box {
-            size 0.001 0.03 0.02
-          }
-        }
-      ]
-    }
-  ]
-  name "flag 4"
-}
-Solid {
-  translation -0.360631 -1.462767 0.087781
-  children [
-    Shape {
-      appearance Appearance {
-        material Material {
-          diffuseColor 0.9 0.9 0.9
-        }
-      }
-      geometry Cylinder {
-        height 0.05
-        radius 0.001
-      }
-    }
-    Transform {
-      translation 0 0 0.02
-      children [
-        Shape {
-          appearance Appearance {
-            material Material {
-              diffuseColor 1 0 1
-            }
-          }
-          geometry Box {
-            size 0.001 0.03 0.02
-          }
-        }
-      ]
-    }
-  ]
-  name "flag 5"
-}
-Solid {
-  translation -0.412023 -2.301635 0.024991
-  children [
-    Shape {
-      appearance Appearance {
-        material Material {
-          diffuseColor 0.9 0.9 0.9
-        }
-      }
-      geometry Cylinder {
-        height 0.05
-        radius 0.001
-      }
-    }
-    Transform {
-      translation 0 0 0.02
-      children [
-        Shape {
-          appearance Appearance {
-            material Material {
-              diffuseColor 0 1 1
-            }
-          }
-          geometry Box {
-            size 0.001 0.03 0.02
-          }
-        }
-      ]
-    }
-  ]
-  name "flag 6"
-}
-Solid {
-  translation -0.412023 -2.301635 0.024991
-  children [
-    Shape {
-      appearance Appearance {
-        material Material {
-          diffuseColor 0.9 0.9 0.9
-        }
-      }
-      geometry Cylinder {
-        height 0.05
-        radius 0.001
-      }
-    }
-    Transform {
-      translation 0 0 0.02
-      children [
-        Shape {
-          appearance Appearance {
-            material Material {
-              diffuseColor 1 0.5 0
-            }
-          }
-          geometry Box {
-            size 0.001 0.03 0.02
-          }
-        }
-      ]
-    }
-  ]
-  name "flag 7"
-}
-Solid {
-  translation -0.360631 -1.462767 0.087781
-  children [
-    Shape {
-      appearance Appearance {
-        material Material {
-          diffuseColor 0.9 0.9 0.9
-        }
-      }
-      geometry Cylinder {
-        height 0.05
-        radius 0.001
-      }
-    }
-    Transform {
-      translation 0 0 0.02
-      children [
-        Shape {
-          appearance Appearance {
-            material Material {
-              diffuseColor 0.5 0 1
-            }
-          }
-          geometry Box {
-            size 0.001 0.03 0.02
-          }
-        }
-      ]
-    }
-  ]
-  name "flag 8"
-}
-Solid {
-  translation -0.263002 -0.827784 0.087131
-  children [
-    Shape {
-      appearance Appearance {
-        material Material {
-          diffuseColor 0.9 0.9 0.9
-        }
-      }
-      geometry Cylinder {
-        height 0.05
-        radius 0.001
-      }
-    }
-    Transform {
-      translation 0 0 0.02
-      children [
-        Shape {
-          appearance Appearance {
-            material Material {
-              diffuseColor 0.5 1 0
-            }
-          }
-          geometry Box {
-            size 0.001 0.03 0.02
-          }
-        }
-      ]
-    }
-  ]
-  name "flag 9"
-}
-Solid {
-  translation 0.016499 -0.167279 0.096485
-  children [
-    Shape {
-      appearance Appearance {
-        material Material {
-          diffuseColor 0.9 0.9 0.9
-        }
-      }
-      geometry Cylinder {
-        height 0.05
-        radius 0.001
-      }
-    }
-    Transform {
-      translation 0 0 0.02
-      children [
-        Shape {
-          appearance Appearance {
-            material Material {
-              diffuseColor 0 0.5 1
-            }
-          }
-          geometry Box {
-            size 0.001 0.03 0.02
-          }
-        }
-      ]
-    }
-  ]
-  name "flag 10"
-}
-Solid {
-  translation 0.088764 0.881653 0.200726
-  children [
-    Shape {
-      appearance Appearance {
-        material Material {
-          diffuseColor 0.9 0.9 0.9
-        }
-      }
-      geometry Cylinder {
-        height 0.05
-        radius 0.001
-      }
-    }
-    Transform {
-      translation 0 0 0.02
-      children [
-        Shape {
-          appearance Appearance {
-            material Material {
-              diffuseColor 1 0.5 0.5
-            }
-          }
-          geometry Box {
-            size 0.001 0.03 0.02
-          }
-        }
-      ]
-    }
-  ]
-  name "flag 11"
-}
-Solid {
-  translation -0.743514 0.601996 0.246700
-  children [
-    Shape {
-      appearance Appearance {
-        material Material {
-          diffuseColor 0.9 0.9 0.9
-        }
-      }
-      geometry Cylinder {
-        height 0.05
-        radius 0.001
-      }
-    }
-    Transform {
-      translation 0 0 0.02
-      children [
-        Shape {
-          appearance Appearance {
-            material Material {
-              diffuseColor 0.5 0.5 1
-            }
-          }
-          geometry Box {
-            size 0.001 0.03 0.02
-          }
-        }
-      ]
-    }
-  ]
-  name "flag 12"
-}
-Solid {
-  translation -0.152930 0.869626 0.185830
-  rotation 0 0 1 0.049722
-  children [
-    Transform {
-      rotation 0 1 0 0.039667
-      children [
-        Shape {
-          appearance Appearance {
-            material Material {
-              diffuseColor 1 1 0
-            }
-          }
-          geometry Box {
-            size 0.484366 0.002 0.001
-          }
-        }
-      ]
-    }
-  ]
-  name "path segment 1"
-}
-Solid {
-  translation 0.052631 0.357187 0.124106
-  rotation 0 0 1 -1.639581
-  children [
-    Transform {
-      rotation 0 1 0 0.098821
-      children [
-        Shape {
-          appearance Appearance {
-            material Material {
-              diffuseColor 1 1 0
-            }
-          }
-          geometry Box {
-            size 1.056574 0.002 0.001
-          }
-        }
-      ]
-    }
-  ]
-  name "path segment 2"
-}
-Solid {
-  translation -0.123251 -0.497531 0.067308
-  rotation 0 0 1 -1.971110
-  children [
-    Transform {
-      rotation 0 1 0 0.013041
-      children [
-        Shape {
-          appearance Appearance {
-            material Material {
-              diffuseColor 1 1 0
-            }
-          }
-          geometry Box {
-            size 0.717269 0.002 0.001
-          }
-        }
-      ]
-    }
-  ]
-  name "path segment 3"
-}
-Solid {
-  translation -0.311816 -1.145276 0.062956
-  rotation 0 0 1 -1.723352
-  children [
-    Transform {
-      rotation 0 1 0 -0.001011
-      children [
-        Shape {
-          appearance Appearance {
-            material Material {
-              diffuseColor 1 1 0
-            }
-          }
-          geometry Box {
-            size 0.642445 0.002 0.001
-          }
-        }
-      ]
-    }
-  ]
-  name "path segment 4"
-}
-Solid {
-  translation -0.386327 -1.882201 0.031886
-  rotation 0 0 1 -1.631984
-  children [
-    Transform {
-      rotation 0 1 0 0.074572
-      children [
-        Shape {
-          appearance Appearance {
-            material Material {
-              diffuseColor 1 1 0
-            }
-          }
-          geometry Box {
-            size 0.842783 0.002 0.001
-          }
-        }
-      ]
-    }
-  ]
-  name "path segment 5"
-}
-Solid {
-  translation -0.386327 -1.882201 0.031886
-  rotation 0 0 1 1.509609
-  children [
-    Transform {
-      rotation 0 1 0 -0.074572
-      children [
-        Shape {
-          appearance Appearance {
-            material Material {
-              diffuseColor 1 1 0
-            }
-          }
-          geometry Box {
-            size 0.842783 0.002 0.001
-          }
-        }
-      ]
-    }
-  ]
-  name "path segment 7"
-}
-Solid {
-  translation -0.311816 -1.145276 0.062956
-  rotation 0 0 1 1.418240
-  children [
-    Transform {
-      rotation 0 1 0 0.001011
-      children [
-        Shape {
-          appearance Appearance {
-            material Material {
-              diffuseColor 1 1 0
-            }
-          }
-          geometry Box {
-            size 0.642445 0.002 0.001
-          }
-        }
-      ]
-    }
-  ]
-  name "path segment 8"
-}
-Solid {
-  translation -0.123251 -0.497531 0.067308
-  rotation 0 0 1 1.170483
-  children [
-    Transform {
-      rotation 0 1 0 -0.013041
-      children [
-        Shape {
-          appearance Appearance {
-            material Material {
-              diffuseColor 1 1 0
-            }
-          }
-          geometry Box {
-            size 0.717269 0.002 0.001
-          }
-        }
-      ]
-    }
-  ]
-  name "path segment 9"
-}
-Solid {
-  translation 0.052631 0.357187 0.124106
-  rotation 0 0 1 1.502012
-  children [
-    Transform {
-      rotation 0 1 0 -0.098821
-      children [
-        Shape {
-          appearance Appearance {
-            material Material {
-              diffuseColor 1 1 0
-            }
-          }
-          geometry Box {
-            size 1.056574 0.002 0.001
-          }
-        }
-      ]
-    }
-  ]
-  name "path segment 10"
-}
-Solid {
-  translation -0.327375 0.741825 0.199213
-  rotation 0 0 1 -2.817431
-  children [
-    Transform {
-      rotation 0 1 0 -0.052314
-      children [
-        Shape {
-          appearance Appearance {
-            material Material {
-              diffuseColor 1 1 0
-            }
-          }
-          geometry Box {
-            size 0.879209 0.002 0.001
-          }
-        }
-      ]
-    }
-  ]
-  name "path segment 11"
-}
-Solid {
-  translation -0.569069 0.729797 0.208817
-  rotation 0 0 1 0.632281
-  children [
-    Transform {
-      rotation 0 1 0 0.061807
-      children [
-        Shape {
-          appearance Appearance {
-            material Material {
-              diffuseColor 1 1 0
-            }
-          }
-          geometry Box {
-            size 0.433329 0.002 0.001
-          }
-        }
-      ]
-    }
-  ]
-  name "path segment 12"
-}
-Solid {
   translation -0.412023 -2.551635 0.046866
   children [
     Shape {
@@ -1349,6 +723,600 @@ Solid {
   name "tree 14 (Oak)"
   boundingObject Cylinder { height 0.34 radius 0.010 }
   locked TRUE
+}
+Solid {
+  translation -0.394624 0.857598 0.219935
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.9 0.9 0.9
+        }
+      }
+      geometry Cylinder {
+        height 0.05
+        radius 0.001
+      }
+    }
+    Transform {
+      translation 0 0 0.02
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 1 0 0
+            }
+          }
+          geometry Box {
+            size 0.001 0.03 0.02
+          }
+        }
+      ]
+    }
+  ]
+  name "flag 1"
+}
+Solid {
+  translation 0.088764 0.881653 0.200726
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.9 0.9 0.9
+        }
+      }
+      geometry Cylinder {
+        height 0.05
+        radius 0.001
+      }
+    }
+    Transform {
+      translation 0 0 0.02
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0 1 0
+            }
+          }
+          geometry Box {
+            size 0.001 0.03 0.02
+          }
+        }
+      ]
+    }
+  ]
+  name "flag 2"
+}
+Solid {
+  translation 0.016499 -0.167279 0.096485
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.9 0.9 0.9
+        }
+      }
+      geometry Cylinder {
+        height 0.05
+        radius 0.001
+      }
+    }
+    Transform {
+      translation 0 0 0.02
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0 0 1
+            }
+          }
+          geometry Box {
+            size 0.001 0.03 0.02
+          }
+        }
+      ]
+    }
+  ]
+  name "flag 3"
+}
+Solid {
+  translation -0.263002 -0.827784 0.087131
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.9 0.9 0.9
+        }
+      }
+      geometry Cylinder {
+        height 0.05
+        radius 0.001
+      }
+    }
+    Transform {
+      translation 0 0 0.02
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 1 1 0
+            }
+          }
+          geometry Box {
+            size 0.001 0.03 0.02
+          }
+        }
+      ]
+    }
+  ]
+  name "flag 4"
+}
+Solid {
+  translation -0.360631 -1.462767 0.087781
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.9 0.9 0.9
+        }
+      }
+      geometry Cylinder {
+        height 0.05
+        radius 0.001
+      }
+    }
+    Transform {
+      translation 0 0 0.02
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 1 0 1
+            }
+          }
+          geometry Box {
+            size 0.001 0.03 0.02
+          }
+        }
+      ]
+    }
+  ]
+  name "flag 5"
+}
+Solid {
+  translation -0.412023 -2.301635 0.024991
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.9 0.9 0.9
+        }
+      }
+      geometry Cylinder {
+        height 0.05
+        radius 0.001
+      }
+    }
+    Transform {
+      translation 0 0 0.02
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0 1 1
+            }
+          }
+          geometry Box {
+            size 0.001 0.03 0.02
+          }
+        }
+      ]
+    }
+  ]
+  name "flag 6"
+}
+Solid {
+  translation -0.360631 -1.462767 0.087781
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.9 0.9 0.9
+        }
+      }
+      geometry Cylinder {
+        height 0.05
+        radius 0.001
+      }
+    }
+    Transform {
+      translation 0 0 0.02
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 1 0.5 0
+            }
+          }
+          geometry Box {
+            size 0.001 0.03 0.02
+          }
+        }
+      ]
+    }
+  ]
+  name "flag 7"
+}
+Solid {
+  translation -0.263002 -0.827784 0.087131
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.9 0.9 0.9
+        }
+      }
+      geometry Cylinder {
+        height 0.05
+        radius 0.001
+      }
+    }
+    Transform {
+      translation 0 0 0.02
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.5 0 1
+            }
+          }
+          geometry Box {
+            size 0.001 0.03 0.02
+          }
+        }
+      ]
+    }
+  ]
+  name "flag 8"
+}
+Solid {
+  translation 0.016499 -0.167279 0.096485
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.9 0.9 0.9
+        }
+      }
+      geometry Cylinder {
+        height 0.05
+        radius 0.001
+      }
+    }
+    Transform {
+      translation 0 0 0.02
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.5 1 0
+            }
+          }
+          geometry Box {
+            size 0.001 0.03 0.02
+          }
+        }
+      ]
+    }
+  ]
+  name "flag 9"
+}
+Solid {
+  translation 0.088764 0.881653 0.200726
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.9 0.9 0.9
+        }
+      }
+      geometry Cylinder {
+        height 0.05
+        radius 0.001
+      }
+    }
+    Transform {
+      translation 0 0 0.02
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0 0.5 1
+            }
+          }
+          geometry Box {
+            size 0.001 0.03 0.02
+          }
+        }
+      ]
+    }
+  ]
+  name "flag 10"
+}
+Solid {
+  translation -0.743514 0.601996 0.246700
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.9 0.9 0.9
+        }
+      }
+      geometry Cylinder {
+        height 0.05
+        radius 0.001
+      }
+    }
+    Transform {
+      translation 0 0 0.02
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 1 0.5 0.5
+            }
+          }
+          geometry Box {
+            size 0.001 0.03 0.02
+          }
+        }
+      ]
+    }
+  ]
+  name "flag 11"
+}
+Solid {
+  translation -0.152930 0.869626 0.185830
+  rotation 0 0 1 0.049722
+  children [
+    Transform {
+      rotation 0 1 0 0.039667
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 1 1 0
+            }
+          }
+          geometry Box {
+            size 0.484366 0.002 0.001
+          }
+        }
+      ]
+    }
+  ]
+  name "path segment 1"
+}
+Solid {
+  translation 0.052631 0.357187 0.124106
+  rotation 0 0 1 -1.639581
+  children [
+    Transform {
+      rotation 0 1 0 0.098821
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 1 1 0
+            }
+          }
+          geometry Box {
+            size 1.056574 0.002 0.001
+          }
+        }
+      ]
+    }
+  ]
+  name "path segment 2"
+}
+Solid {
+  translation -0.123251 -0.497531 0.067308
+  rotation 0 0 1 -1.971110
+  children [
+    Transform {
+      rotation 0 1 0 0.013041
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 1 1 0
+            }
+          }
+          geometry Box {
+            size 0.717269 0.002 0.001
+          }
+        }
+      ]
+    }
+  ]
+  name "path segment 3"
+}
+Solid {
+  translation -0.311816 -1.145276 0.062956
+  rotation 0 0 1 -1.723352
+  children [
+    Transform {
+      rotation 0 1 0 -0.001011
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 1 1 0
+            }
+          }
+          geometry Box {
+            size 0.642445 0.002 0.001
+          }
+        }
+      ]
+    }
+  ]
+  name "path segment 4"
+}
+Solid {
+  translation -0.386327 -1.882201 0.031886
+  rotation 0 0 1 -1.631984
+  children [
+    Transform {
+      rotation 0 1 0 0.074572
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 1 1 0
+            }
+          }
+          geometry Box {
+            size 0.842783 0.002 0.001
+          }
+        }
+      ]
+    }
+  ]
+  name "path segment 5"
+}
+Solid {
+  translation -0.386327 -1.882201 0.031886
+  rotation 0 0 1 1.509609
+  children [
+    Transform {
+      rotation 0 1 0 -0.074572
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 1 1 0
+            }
+          }
+          geometry Box {
+            size 0.842783 0.002 0.001
+          }
+        }
+      ]
+    }
+  ]
+  name "path segment 6"
+}
+Solid {
+  translation -0.311816 -1.145276 0.062956
+  rotation 0 0 1 1.418240
+  children [
+    Transform {
+      rotation 0 1 0 0.001011
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 1 1 0
+            }
+          }
+          geometry Box {
+            size 0.642445 0.002 0.001
+          }
+        }
+      ]
+    }
+  ]
+  name "path segment 7"
+}
+Solid {
+  translation -0.123251 -0.497531 0.067308
+  rotation 0 0 1 1.170483
+  children [
+    Transform {
+      rotation 0 1 0 -0.013041
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 1 1 0
+            }
+          }
+          geometry Box {
+            size 0.717269 0.002 0.001
+          }
+        }
+      ]
+    }
+  ]
+  name "path segment 8"
+}
+Solid {
+  translation 0.052631 0.357187 0.124106
+  rotation 0 0 1 1.502012
+  children [
+    Transform {
+      rotation 0 1 0 -0.098821
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 1 1 0
+            }
+          }
+          geometry Box {
+            size 1.056574 0.002 0.001
+          }
+        }
+      ]
+    }
+  ]
+  name "path segment 9"
+}
+Solid {
+  translation -0.327375 0.741825 0.199213
+  rotation 0 0 1 -2.817431
+  children [
+    Transform {
+      rotation 0 1 0 -0.052314
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 1 1 0
+            }
+          }
+          geometry Box {
+            size 0.879209 0.002 0.001
+          }
+        }
+      ]
+    }
+  ]
+  name "path segment 10"
+}
+Solid {
+  translation -0.569069 0.729797 0.208817
+  rotation 0 0 1 0.632281
+  children [
+    Transform {
+      rotation 0 1 0 0.061807
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 1 1 0
+            }
+          }
+          geometry Box {
+            size 0.433329 0.002 0.001
+          }
+        }
+      ]
+    }
+  ]
+  name "path segment 11"
 }
 Robot {
   translation -0.394624 0.857598 0.224935
