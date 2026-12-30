@@ -1,0 +1,569 @@
+#VRML_SIM R2027a utf8
+
+PROTO WheelsTrees [] {
+  Group {
+    children [
+Solid {
+  translation -1.058605 -1.237710 0.184502
+  children [
+    Shape {
+      appearance Appearance { material Material { diffuseColor 0.40 0.28 0.18 } }
+      geometry Cylinder { height 0.34 radius 0.010 }
+    }
+    Transform {
+      translation 0 0 0.36
+      children [
+        Shape {
+          appearance Appearance { material Material { diffuseColor 0.30 0.50 0.30 } }
+          geometry Cone { bottomRadius 0.10 height 0.32 }
+        }
+      ]
+    }
+  ]
+  name "tree 1 (Sassafras)"
+  boundingObject Cylinder { height 0.34 radius 0.010 }
+  locked TRUE
+}
+Solid {
+  translation -1.488705 -1.314874 0.177706
+  children [
+    Shape {
+      appearance Appearance { material Material { diffuseColor 0.40 0.28 0.18 } }
+      geometry Cylinder { height 0.34 radius 0.010 }
+    }
+    Transform {
+      translation 0 0 0.36
+      children [
+        Shape {
+          appearance Appearance { material Material { diffuseColor 0.30 0.50 0.30 } }
+          geometry Cone { bottomRadius 0.10 height 0.32 }
+        }
+      ]
+    }
+  ]
+  name "tree 2 (Sassafras)"
+  boundingObject Cylinder { height 0.34 radius 0.010 }
+  locked TRUE
+}
+Solid {
+  translation 0.708802 -1.101110 0.170703
+  children [
+    Shape {
+      appearance Appearance { material Material { diffuseColor 0.40 0.28 0.18 } }
+      geometry Cylinder { height 0.34 radius 0.010 }
+    }
+    Transform {
+      translation 0 0 0.36
+      children [
+        Shape {
+          appearance Appearance { material Material { diffuseColor 0.30 0.50 0.30 } }
+          geometry Cone { bottomRadius 0.10 height 0.32 }
+        }
+      ]
+    }
+  ]
+  name "tree 3 (Sassafras)"
+  boundingObject Cylinder { height 0.34 radius 0.010 }
+  locked TRUE
+}
+Solid {
+  translation 1.195540 -0.631621 0.179377
+  children [
+    Shape {
+      appearance Appearance { material Material { diffuseColor 0.40 0.28 0.18 } }
+      geometry Cylinder { height 0.34 radius 0.010 }
+    }
+    Transform {
+      translation 0 0 0.36
+      children [
+        Shape {
+          appearance Appearance { material Material { diffuseColor 0.30 0.50 0.30 } }
+          geometry Cone { bottomRadius 0.10 height 0.32 }
+        }
+      ]
+    }
+  ]
+  name "tree 4 (Sassafras)"
+  boundingObject Cylinder { height 0.34 radius 0.010 }
+  locked TRUE
+}
+Solid {
+  translation 0.768440 -0.682289 0.176494
+  children [
+    Shape {
+      appearance Appearance { material Material { diffuseColor 0.40 0.28 0.18 } }
+      geometry Cylinder { height 0.34 radius 0.010 }
+    }
+    Transform {
+      translation 0 0 0.36
+      children [
+        Shape {
+          appearance Appearance { material Material { diffuseColor 0.30 0.50 0.30 } }
+          geometry Cone { bottomRadius 0.10 height 0.32 }
+        }
+      ]
+    }
+  ]
+  name "tree 5 (Sassafras)"
+  boundingObject Cylinder { height 0.34 radius 0.010 }
+  locked TRUE
+}
+Solid {
+  translation 0.733951 -0.855613 0.183694
+  children [
+    Shape {
+      appearance Appearance { material Material { diffuseColor 0.40 0.28 0.18 } }
+      geometry Cylinder { height 0.34 radius 0.010 }
+    }
+    Transform {
+      translation 0 0 0.42
+      children [
+        Shape {
+          appearance Appearance { material Material { diffuseColor 0.30 0.45 0.25 } }
+          geometry Sphere { radius 0.11 }
+        }
+      ]
+    }
+    Transform {
+      translation 0.07 0 0.38
+      children [
+        Shape {
+          appearance Appearance { material Material { diffuseColor 0.30 0.45 0.25 } }
+          geometry Sphere { radius 0.08 }
+        }
+      ]
+    }
+    Transform {
+      translation -0.07 0 0.38
+      children [
+        Shape {
+          appearance Appearance { material Material { diffuseColor 0.30 0.45 0.25 } }
+          geometry Sphere { radius 0.08 }
+        }
+      ]
+    }
+    Transform {
+      translation 0 0.07 0.38
+      children [
+        Shape {
+          appearance Appearance { material Material { diffuseColor 0.30 0.45 0.25 } }
+          geometry Sphere { radius 0.08 }
+        }
+      ]
+    }
+    Transform {
+      translation 0 -0.07 0.38
+      children [
+        Shape {
+          appearance Appearance { material Material { diffuseColor 0.30 0.45 0.25 } }
+          geometry Sphere { radius 0.08 }
+        }
+      ]
+    }
+  ]
+  name "tree 6 (Oak)"
+  boundingObject Cylinder { height 0.34 radius 0.010 }
+  locked TRUE
+}
+Solid {
+  translation 0.818331 -0.562401 0.166846
+  children [
+    Shape {
+      appearance Appearance { material Material { diffuseColor 0.40 0.28 0.18 } }
+      geometry Cylinder { height 0.34 radius 0.010 }
+    }
+    Transform {
+      translation 0 0 0.42
+      children [
+        Shape {
+          appearance Appearance { material Material { diffuseColor 0.30 0.45 0.25 } }
+          geometry Sphere { radius 0.11 }
+        }
+      ]
+    }
+    Transform {
+      translation 0.07 0 0.38
+      children [
+        Shape {
+          appearance Appearance { material Material { diffuseColor 0.30 0.45 0.25 } }
+          geometry Sphere { radius 0.08 }
+        }
+      ]
+    }
+    Transform {
+      translation -0.07 0 0.38
+      children [
+        Shape {
+          appearance Appearance { material Material { diffuseColor 0.30 0.45 0.25 } }
+          geometry Sphere { radius 0.08 }
+        }
+      ]
+    }
+    Transform {
+      translation 0 0.07 0.38
+      children [
+        Shape {
+          appearance Appearance { material Material { diffuseColor 0.30 0.45 0.25 } }
+          geometry Sphere { radius 0.08 }
+        }
+      ]
+    }
+    Transform {
+      translation 0 -0.07 0.38
+      children [
+        Shape {
+          appearance Appearance { material Material { diffuseColor 0.30 0.45 0.25 } }
+          geometry Sphere { radius 0.08 }
+        }
+      ]
+    }
+  ]
+  name "tree 7 (Oak)"
+  boundingObject Cylinder { height 0.34 radius 0.010 }
+  locked TRUE
+}
+Solid {
+  translation -1.314930 -0.913954 0.203592
+  children [
+    Shape {
+      appearance Appearance { material Material { diffuseColor 0.40 0.28 0.18 } }
+      geometry Cylinder { height 0.34 radius 0.010 }
+    }
+    Transform {
+      translation 0 0 0.42
+      children [
+        Shape {
+          appearance Appearance { material Material { diffuseColor 0.30 0.45 0.25 } }
+          geometry Sphere { radius 0.11 }
+        }
+      ]
+    }
+    Transform {
+      translation 0.07 0 0.38
+      children [
+        Shape {
+          appearance Appearance { material Material { diffuseColor 0.30 0.45 0.25 } }
+          geometry Sphere { radius 0.08 }
+        }
+      ]
+    }
+    Transform {
+      translation -0.07 0 0.38
+      children [
+        Shape {
+          appearance Appearance { material Material { diffuseColor 0.30 0.45 0.25 } }
+          geometry Sphere { radius 0.08 }
+        }
+      ]
+    }
+    Transform {
+      translation 0 0.07 0.38
+      children [
+        Shape {
+          appearance Appearance { material Material { diffuseColor 0.30 0.45 0.25 } }
+          geometry Sphere { radius 0.08 }
+        }
+      ]
+    }
+    Transform {
+      translation 0 -0.07 0.38
+      children [
+        Shape {
+          appearance Appearance { material Material { diffuseColor 0.30 0.45 0.25 } }
+          geometry Sphere { radius 0.08 }
+        }
+      ]
+    }
+  ]
+  name "tree 8 (Oak)"
+  boundingObject Cylinder { height 0.34 radius 0.010 }
+  locked TRUE
+}
+Solid {
+  translation -1.492076 -1.108834 0.196809
+  children [
+    Shape {
+      appearance Appearance { material Material { diffuseColor 0.40 0.28 0.18 } }
+      geometry Cylinder { height 0.34 radius 0.010 }
+    }
+    Transform {
+      translation 0 0 0.42
+      children [
+        Shape {
+          appearance Appearance { material Material { diffuseColor 0.30 0.45 0.25 } }
+          geometry Sphere { radius 0.11 }
+        }
+      ]
+    }
+    Transform {
+      translation 0.07 0 0.38
+      children [
+        Shape {
+          appearance Appearance { material Material { diffuseColor 0.30 0.45 0.25 } }
+          geometry Sphere { radius 0.08 }
+        }
+      ]
+    }
+    Transform {
+      translation -0.07 0 0.38
+      children [
+        Shape {
+          appearance Appearance { material Material { diffuseColor 0.30 0.45 0.25 } }
+          geometry Sphere { radius 0.08 }
+        }
+      ]
+    }
+    Transform {
+      translation 0 0.07 0.38
+      children [
+        Shape {
+          appearance Appearance { material Material { diffuseColor 0.30 0.45 0.25 } }
+          geometry Sphere { radius 0.08 }
+        }
+      ]
+    }
+    Transform {
+      translation 0 -0.07 0.38
+      children [
+        Shape {
+          appearance Appearance { material Material { diffuseColor 0.30 0.45 0.25 } }
+          geometry Sphere { radius 0.08 }
+        }
+      ]
+    }
+  ]
+  name "tree 9 (Oak)"
+  boundingObject Cylinder { height 0.34 radius 0.010 }
+  locked TRUE
+}
+Solid {
+  translation -1.241588 -1.171097 0.191221
+  children [
+    Shape {
+      appearance Appearance { material Material { diffuseColor 0.40 0.28 0.18 } }
+      geometry Cylinder { height 0.34 radius 0.010 }
+    }
+    Transform {
+      translation 0 0 0.42
+      children [
+        Shape {
+          appearance Appearance { material Material { diffuseColor 0.30 0.45 0.25 } }
+          geometry Sphere { radius 0.11 }
+        }
+      ]
+    }
+    Transform {
+      translation 0.07 0 0.38
+      children [
+        Shape {
+          appearance Appearance { material Material { diffuseColor 0.30 0.45 0.25 } }
+          geometry Sphere { radius 0.08 }
+        }
+      ]
+    }
+    Transform {
+      translation -0.07 0 0.38
+      children [
+        Shape {
+          appearance Appearance { material Material { diffuseColor 0.30 0.45 0.25 } }
+          geometry Sphere { radius 0.08 }
+        }
+      ]
+    }
+    Transform {
+      translation 0 0.07 0.38
+      children [
+        Shape {
+          appearance Appearance { material Material { diffuseColor 0.30 0.45 0.25 } }
+          geometry Sphere { radius 0.08 }
+        }
+      ]
+    }
+    Transform {
+      translation 0 -0.07 0.38
+      children [
+        Shape {
+          appearance Appearance { material Material { diffuseColor 0.30 0.45 0.25 } }
+          geometry Sphere { radius 0.08 }
+        }
+      ]
+    }
+  ]
+  name "tree 11 (Oak)"
+  boundingObject Cylinder { height 0.34 radius 0.010 }
+  locked TRUE
+}
+Solid {
+  translation -1.004484 -1.014694 0.194925
+  children [
+    Shape {
+      appearance Appearance { material Material { diffuseColor 0.40 0.28 0.18 } }
+      geometry Cylinder { height 0.34 radius 0.010 }
+    }
+    Transform {
+      translation 0 0 0.42
+      children [
+        Shape {
+          appearance Appearance { material Material { diffuseColor 0.30 0.45 0.25 } }
+          geometry Sphere { radius 0.11 }
+        }
+      ]
+    }
+    Transform {
+      translation 0.07 0 0.38
+      children [
+        Shape {
+          appearance Appearance { material Material { diffuseColor 0.30 0.45 0.25 } }
+          geometry Sphere { radius 0.08 }
+        }
+      ]
+    }
+    Transform {
+      translation -0.07 0 0.38
+      children [
+        Shape {
+          appearance Appearance { material Material { diffuseColor 0.30 0.45 0.25 } }
+          geometry Sphere { radius 0.08 }
+        }
+      ]
+    }
+    Transform {
+      translation 0 0.07 0.38
+      children [
+        Shape {
+          appearance Appearance { material Material { diffuseColor 0.30 0.45 0.25 } }
+          geometry Sphere { radius 0.08 }
+        }
+      ]
+    }
+    Transform {
+      translation 0 -0.07 0.38
+      children [
+        Shape {
+          appearance Appearance { material Material { diffuseColor 0.30 0.45 0.25 } }
+          geometry Sphere { radius 0.08 }
+        }
+      ]
+    }
+  ]
+  name "tree 12 (Oak)"
+  boundingObject Cylinder { height 0.34 radius 0.010 }
+  locked TRUE
+}
+Solid {
+  translation 0.511916 -1.140153 0.145908
+  children [
+    Shape {
+      appearance Appearance { material Material { diffuseColor 0.40 0.28 0.18 } }
+      geometry Cylinder { height 0.34 radius 0.010 }
+    }
+    Transform {
+      translation 0 0 0.42
+      children [
+        Shape {
+          appearance Appearance { material Material { diffuseColor 0.30 0.45 0.25 } }
+          geometry Sphere { radius 0.11 }
+        }
+      ]
+    }
+    Transform {
+      translation 0.07 0 0.38
+      children [
+        Shape {
+          appearance Appearance { material Material { diffuseColor 0.30 0.45 0.25 } }
+          geometry Sphere { radius 0.08 }
+        }
+      ]
+    }
+    Transform {
+      translation -0.07 0 0.38
+      children [
+        Shape {
+          appearance Appearance { material Material { diffuseColor 0.30 0.45 0.25 } }
+          geometry Sphere { radius 0.08 }
+        }
+      ]
+    }
+    Transform {
+      translation 0 0.07 0.38
+      children [
+        Shape {
+          appearance Appearance { material Material { diffuseColor 0.30 0.45 0.25 } }
+          geometry Sphere { radius 0.08 }
+        }
+      ]
+    }
+    Transform {
+      translation 0 -0.07 0.38
+      children [
+        Shape {
+          appearance Appearance { material Material { diffuseColor 0.30 0.45 0.25 } }
+          geometry Sphere { radius 0.08 }
+        }
+      ]
+    }
+  ]
+  name "tree 13 (Oak)"
+  boundingObject Cylinder { height 0.34 radius 0.010 }
+  locked TRUE
+}
+Solid {
+  translation 0.807501 -0.388200 0.146878
+  children [
+    Shape {
+      appearance Appearance { material Material { diffuseColor 0.40 0.28 0.18 } }
+      geometry Cylinder { height 0.34 radius 0.010 }
+    }
+    Transform {
+      translation 0 0 0.42
+      children [
+        Shape {
+          appearance Appearance { material Material { diffuseColor 0.30 0.45 0.25 } }
+          geometry Sphere { radius 0.11 }
+        }
+      ]
+    }
+    Transform {
+      translation 0.07 0 0.38
+      children [
+        Shape {
+          appearance Appearance { material Material { diffuseColor 0.30 0.45 0.25 } }
+          geometry Sphere { radius 0.08 }
+        }
+      ]
+    }
+    Transform {
+      translation -0.07 0 0.38
+      children [
+        Shape {
+          appearance Appearance { material Material { diffuseColor 0.30 0.45 0.25 } }
+          geometry Sphere { radius 0.08 }
+        }
+      ]
+    }
+    Transform {
+      translation 0 0.07 0.38
+      children [
+        Shape {
+          appearance Appearance { material Material { diffuseColor 0.30 0.45 0.25 } }
+          geometry Sphere { radius 0.08 }
+        }
+      ]
+    }
+    Transform {
+      translation 0 -0.07 0.38
+      children [
+        Shape {
+          appearance Appearance { material Material { diffuseColor 0.30 0.45 0.25 } }
+          geometry Sphere { radius 0.08 }
+        }
+      ]
+    }
+  ]
+  name "tree 14 (Oak)"
+  boundingObject Cylinder { height 0.34 radius 0.010 }
+  locked TRUE
+}
+    ]
+  }
+}
