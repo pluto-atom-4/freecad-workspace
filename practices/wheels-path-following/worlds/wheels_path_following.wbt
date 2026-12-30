@@ -1123,63 +1123,6 @@ Solid {
   locked TRUE
 }
 Solid {
-  translation -1.314928 -0.913954 0.203593
-  children [
-    Shape {
-      appearance Appearance { material Material { diffuseColor 0.40 0.28 0.18 } }
-      geometry Cylinder { height 0.34 radius 0.010 }
-    }
-    Transform {
-      translation 0 0 0.42
-      children [
-        Shape {
-          appearance Appearance { material Material { diffuseColor 0.30 0.45 0.25 } }
-          geometry Sphere { radius 0.11 }
-        }
-      ]
-    }
-    Transform {
-      translation 0.07 0 0.38
-      children [
-        Shape {
-          appearance Appearance { material Material { diffuseColor 0.30 0.45 0.25 } }
-          geometry Sphere { radius 0.08 }
-        }
-      ]
-    }
-    Transform {
-      translation -0.07 0 0.38
-      children [
-        Shape {
-          appearance Appearance { material Material { diffuseColor 0.30 0.45 0.25 } }
-          geometry Sphere { radius 0.08 }
-        }
-      ]
-    }
-    Transform {
-      translation 0 0.07 0.38
-      children [
-        Shape {
-          appearance Appearance { material Material { diffuseColor 0.30 0.45 0.25 } }
-          geometry Sphere { radius 0.08 }
-        }
-      ]
-    }
-    Transform {
-      translation 0 -0.07 0.38
-      children [
-        Shape {
-          appearance Appearance { material Material { diffuseColor 0.30 0.45 0.25 } }
-          geometry Sphere { radius 0.08 }
-        }
-      ]
-    }
-  ]
-  name "tree 10 (Oak)"
-  boundingObject Cylinder { height 0.34 radius 0.010 }
-  locked TRUE
-}
-Solid {
   translation -1.241588 -1.171097 0.191221
   children [
     Shape {
@@ -1724,7 +1667,6 @@ Robot {
     }
   }
   ]
-  contactMaterial "body"
   boundingObject Box {
     size 0.04 0.02 0.088
   }
@@ -1735,7 +1677,6 @@ Robot {
   }
   name "wheels_path_following"
   controller "wheels_path_following"
-  supervisor TRUE
 }
 
 
