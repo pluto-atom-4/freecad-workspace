@@ -11,6 +11,7 @@ CORNER_ANGLE = 0.52  # rad; about 30 deg heading error
 MAX_SPEED = 3.0  # rad/s; motor maxVelocity is 3.5
 TURN_COEFFICIENT = 1.0
 DISTANCE_TOLERANCE = 0.05  # m; about half a robot length
+TILT_LIMIT = math.radians(30)  # rad; IMU roll or pitch, latched once exceeded
 SCALE = 0.03 / 0.32  # wheel radius ratio: robot 0.03 m / moose tireRadius 0.32 m
 MOOSE_TARGETS = [
     (-4.209318, 9.147717), (0.946812, 9.404304), (0.175989, -1.784311),
@@ -47,6 +48,7 @@ def main() -> None:
     camera.enable(TIME_STEP)
 
     index = 0
+    tilted = False
     while robot.step(TIME_STEP) != -1:
         x, y, z = gps.getValues()
         roll, pitch, _ = imu.getRollPitchYaw()
@@ -54,6 +56,11 @@ def main() -> None:
         heading = math.atan2(north_x, north_z)
         tx, ty = TARGETS[index]
         print(f"x {x:.3f} y {y:.3f} z {z:.3f} roll {roll:.3f} pitch {pitch:.3f} target {index + 1}")
+        if tilted or abs(roll) > TILT_LIMIT or abs(pitch) > TILT_LIMIT:
+            tilted = True
+            left.setVelocity(0.0)
+            right.setVelocity(0.0)
+            continue
         if math.hypot(tx - x, ty - y) < DISTANCE_TOLERANCE:
             print(f"target {index + 1} reached")
             index = (index + 1) % len(TARGETS)
