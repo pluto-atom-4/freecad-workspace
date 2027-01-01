@@ -880,62 +880,6 @@ Robot {
         }
       }
     }
-  BallJoint {
-    jointParameters BallJointParameters {
-      anchor 0.035 0.015 0
-    }
-    endPoint Solid {
-      translation 0.035 0.015 0
-      children [
-        Shape {
-          appearance Appearance {
-            material Material {
-              diffuseColor 0.2 0.2 0.2
-            }
-          }
-          geometry Sphere {
-            radius 0.01
-          }
-        }
-      ]
-      name "outrigger front"
-      boundingObject Sphere {
-        radius 0.01
-      }
-      physics Physics {
-        density -1
-        mass 0.01
-      }
-    }
-  }
-  BallJoint {
-    jointParameters BallJointParameters {
-      anchor -0.035 0.015 0
-    }
-    endPoint Solid {
-      translation -0.035 0.015 0
-      children [
-        Shape {
-          appearance Appearance {
-            material Material {
-              diffuseColor 0.2 0.2 0.2
-            }
-          }
-          geometry Sphere {
-            radius 0.01
-          }
-        }
-      ]
-      name "outrigger back"
-      boundingObject Sphere {
-        radius 0.01
-      }
-      physics Physics {
-        density -1
-        mass 0.01
-      }
-    }
-  }
   ]
   boundingObject Box {
     size 0.04 0.02 0.088
