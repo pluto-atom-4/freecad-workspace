@@ -41,15 +41,19 @@ def main() -> None:
     compass = robot.getDevice("compass")
     gps.enable(TIME_STEP)
     compass.enable(TIME_STEP)
+    imu = robot.getDevice("imu")
+    imu.enable(TIME_STEP)
     camera = robot.getDevice("camera")
     camera.enable(TIME_STEP)
 
     index = 0
     while robot.step(TIME_STEP) != -1:
-        x, y, _ = gps.getValues()
+        x, y, z = gps.getValues()
+        roll, pitch, _ = imu.getRollPitchYaw()
         north_x, _, north_z = compass.getValues()
         heading = math.atan2(north_x, north_z)
         tx, ty = TARGETS[index]
+        print(f"x {x:.3f} y {y:.3f} z {z:.3f} roll {roll:.3f} pitch {pitch:.3f} target {index + 1}")
         if math.hypot(tx - x, ty - y) < DISTANCE_TOLERANCE:
             print(f"target {index + 1} reached")
             index = (index + 1) % len(TARGETS)
