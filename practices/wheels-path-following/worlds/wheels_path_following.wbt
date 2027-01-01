@@ -6,7 +6,7 @@ EXTERNPROTO "../protos/WheelsArena.proto"
 
 WorldInfo {
   info [
-    "Wheeled path-following demo on the moose arena: a two-wheel robot with GPS and compass."
+    "Wheeled path-following demo on the moose arena: a two-wheel robot with GPS, compass and IMU."
   ]
   title "Wheels Path Following"
   CFM 0.0003
@@ -629,6 +629,10 @@ Robot {
     }
     Compass {
       name "compass"
+    }
+    InertialUnit {
+      rotation 1 0 0 1.5708
+      name "imu"
     }
     Camera {
       translation 0.03 -0.03 0
