@@ -942,8 +942,8 @@ Robot {
   }
   physics Physics {
     density -1
-    mass 0.064
-    centerOfMass [ 0 0.002 0 ]
+    mass 0.25
+    centerOfMass [ 0 0.03 0 ]
   }
   name "wheels_path_following"
   controller "wheels_path_following"
